@@ -1,0 +1,5 @@
+playwright==1.44.0
+pandas==2.2.2
+deep-translator==1.11.4
+requests==2.31.0
+schedule==1.2.1
